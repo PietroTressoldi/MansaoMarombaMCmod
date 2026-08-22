@@ -1,3 +1,7 @@
 {
-  "item.mansaomarombamod.whisky_sabor_energetico": "Whisky Sabor Energético 1L"
+  "item.mansaomarombamod.whisky_sabor_energetico": "Whisky Sabor Energético 1L",
+  "item.mansaomarombamod.whisky_sabor_job": "Whisky Sabor Job 1L",
+  "item.mansaomarombamod.whisky_sabor_tigrinho": "Whisky Sabor Tigrinho 1L",
+
+  "entity.mansaomarombamod.toguro" : "Toguro"
 }

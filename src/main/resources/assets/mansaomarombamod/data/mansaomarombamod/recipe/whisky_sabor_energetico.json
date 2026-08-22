@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " . ",
+    "#u#",
+    " C "
+  ],
+  "key": {
+    ".": "minecraft:blaze_powder",
+    "#": "minecraft:sugar",
+    "u": "minecraft:glass_bottle",
+    "C": "minecraft:cocoa_beans"
+  },
+  "result": {}
+}
