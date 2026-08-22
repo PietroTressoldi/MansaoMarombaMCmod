@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "mansomarombamod",
+	"version": "${version}",
+	"name": "MansãoMarombaMod",
+	"description": "Mod que adiciona as bebidas da mansao maromba",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/mansomarombamod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.pietrotressoldi.mansaomarombamod.MansaoMarombaMod"
+		],
+		"fabric-datagen": [
+			"com.pietrotressoldi.mansaomarombamod.MansaoMarombaModDataGenerator"
+		],
+		"client": [
+			"com.pietrotressoldi.mansaomarombamod.MansaoMarombaModClient"
+		]
+	},
+	"mixins": [
+		"mansomarombamod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
